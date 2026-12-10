@@ -37,3 +37,14 @@ def buscar_aluno():
             return
 
     print("Aluno não encontrado.")
+
+def remover_aluno():
+    matricula = input("Digite a matrícula do aluno que deseja remover: ")
+
+    for aluno in alunos:
+        if aluno["matricula"] == matricula:
+            alunos.remove(aluno)
+            print("Aluno removido com sucesso!")
+            return
+
+    print("Aluno não encontrado.")

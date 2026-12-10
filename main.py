@@ -1,5 +1,5 @@
 
-from alunos import cadastrar_aluno, listar_alunos, buscar_aluno
+from aluno import cadastrar_aluno, listar_alunos, buscar_aluno, remover_aluno
 
 
 def menu():
@@ -8,6 +8,7 @@ def menu():
         print("1 - Cadastrar aluno")
         print("2 - Listar alunos")
         print("3 - Buscar aluno")
+        print("4 - Remover aluno")
         print("0 - Sair")
 
         opcao = input("Escolha uma opção: ")
@@ -20,6 +21,9 @@ def menu():
 
         elif opcao == "3":
             buscar_aluno()
+
+        elif opcao == "4":
+            remover_aluno()
 
         elif opcao == "0":
             print("Encerrando o sistema...")

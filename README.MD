@@ -17,3 +17,11 @@ Execute o seguinte comando no terminal:
 ```bash
 python main.py
 ```
+
+>>>>>>> origin/main
+>>>>>>>
+>>>>>>
+>>>>>
+>>>>
+>>>
+>>
