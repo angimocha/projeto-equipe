@@ -3,8 +3,13 @@ alunos = []
 
 
 def cadastrar_aluno():
-    nome = input("Nome do aluno: ")
-    matricula = input("Matrícula: ")
+    nome = input("Nome do aluno: ").strip()
+    matricula = input("Matrícula: ").strip()
+
+    for aluno in alunos:
+        if aluno["matricula"] == matricula:
+            print("Erro: já existe um aluno cadastrado com essa matrícula.")
+            return
 
     aluno = {
         "nome": nome,
